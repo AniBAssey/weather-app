@@ -1,0 +1,70 @@
+/* Base Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+    background-color: #f4f4f9;
+    margin: 0;
+}
+
+.container {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    text-align: center;
+    width: 280px; /* Default for mobile */
+}
+
+select, button {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    font-size: 1rem;
+}
+
+button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+#weather-display {
+    margin-top: 20px;
+    border-top: 2px solid #f0f0f0;
+    padding-top: 20px;
+}
+
+#weather-icon {
+    width: 80px;
+    height: 80px;
+}
+
+/* Media Query - Placed at the bottom of the build */
+@media screen and (min-width: 600px) {
+    .container {
+        width: 400px;
+        padding: 3rem;
+    }
+
+    h1 {
+        font-size: 2.2rem;
+    }
+
+    #weather-display p {
+        display: flex;
+        justify-content: space-between;
+        font-size: 1.1rem;
+        padding: 5px 0;
+    }
+}
